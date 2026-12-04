@@ -3,7 +3,7 @@ A BepInEx plugin for PC Building Simulator 2 that adds some extra CPUs to the ga
 
 
 # Installation
-First, install [BepInEx 6](https://github.com/BepInEx/BepInEx/discussions/969). You should be able to follow the instructions [here](https://docs.bepinex.dev/articles/user_guide/installation/index.html) to install it.
+First, install [BepInEx 6](https://github.com/BepInEx/BepInEx/discussions/969) into your copy of PCBS2. You should be able to follow the instructions [here](https://docs.bepinex.dev/articles/user_guide/installation/index.html) to install it.
 
 Then, download the latest release of this plugin, and paste it into your plugins folder. 
 
